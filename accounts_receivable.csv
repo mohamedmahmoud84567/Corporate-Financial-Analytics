@@ -1,0 +1,4 @@
+invoice_id,customer_name,amount_due,due_date,status
+1,Alpha Corp,15000.00,2026-08-05,Unpaid
+2,Beta Ltd,8500.00,2026-07-20,Overdue
+3,Gamma Inc,12000.00,2026-08-12,Unpaid

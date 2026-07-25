@@ -1,0 +1,6 @@
+expense_id,expense_type,amount,transaction_date
+1,COGS,35000.00,2026-07-02
+2,Marketing,8000.00,2026-07-06
+3,Salaries,22000.00,2026-07-15
+4,COGS,41000.00,2026-07-19
+5,Rent & Utilities,5000.00,2026-07-20

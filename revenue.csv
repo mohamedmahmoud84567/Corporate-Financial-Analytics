@@ -1,0 +1,6 @@
+revenue_id,category,amount,transaction_date
+1,Product Sales,55000.00,2026-07-01
+2,Service Fees,12000.00,2026-07-05
+3,Product Sales,62000.00,2026-07-12
+4,Software Licenses,25000.00,2026-07-18
+5,Service Fees,15000.00,2026-07-22
